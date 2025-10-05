@@ -30,7 +30,9 @@ A few other files that you may wish to search for are .txt files or other web ap
 
 3. css
 
-gobuster dir -u http://10.10.252.123/myfolder -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x.html,.css,.js
+gobuster dir -u http://10.10.252.123/myfolder -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x.html,.css,.js (command outdated)
+gobuster -m dir -u=http://10.201.97.157 -w=/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt (use this <-m will set the mode>)
+
 
 The -k Flag
 The -k flag is special because it has an important use during penetration tests and captures the flag events. In a capture the flag room on TryHackMe for example, if HTTPS is enabled, you will most likely encounter an invalid cert error like the one below
